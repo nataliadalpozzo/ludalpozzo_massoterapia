@@ -146,7 +146,7 @@ section[id]{scroll-margin-top:calc(var(--top) + 8px)}
 .ck svg{width:16px;height:16px}
 @media (min-width:920px){.pra{grid-template-columns:.9fr 1.1fr;gap:80px;align-items:end}}
 
-/* ---------- cardápio ---------- */
+/* ---------- catálogo ---------- */
 .sec--menu{background:#fff;overflow:hidden}
 .water--menu{left:-2vw;top:60px}
 .sec--menu .wrap{position:relative;z-index:1}

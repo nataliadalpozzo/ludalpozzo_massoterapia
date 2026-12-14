@@ -21,7 +21,7 @@ window.SITE = {
 
   // Preços
   precoSessao: "R$ 200",
-  // Preço de cada massagem do cardápio. Vazio = aparece "Consulte".
+  // Preço de cada massagem do catálogo. Vazio = aparece "Consulte".
   precoEnergetica: "R$ 200",
   precoTopRelax: "R$ 200",
   precoTopRedux: "R$ 200",

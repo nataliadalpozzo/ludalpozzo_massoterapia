@@ -61,7 +61,7 @@
     });
   });
 
-  /* ---------- 3. Filtro do cardápio ---------- */
+  /* ---------- 3. Filtro do catálogo ---------- */
   var filters = $$(".filter");
   filters.forEach(function (f) {
     f.addEventListener("click", function () {

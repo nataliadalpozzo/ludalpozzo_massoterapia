@@ -1,6 +1,6 @@
 # Site da Luciana Dal Pozzo · Massoterapia
 
-Site estático (cardápio de serviços + agendamento pelo WhatsApp). Não precisa de servidor, banco de dados nem mensalidade: o GitHub Pages hospeda de graça.
+Site estático (catálogo de serviços + agendamento pelo WhatsApp). Não precisa de servidor, banco de dados nem mensalidade: o GitHub Pages hospeda de graça.
 
 ## O que tem na pasta
 
@@ -25,7 +25,7 @@ precoPacote5: "R$ 900",
 precoTopDupla: "R$ 350",
 ```
 
-Cada massagem do cardápio tem o seu preço (`precoEnergetica`, `precoTopRelax`, `precoTopRedux`, `precoMioTop`, `precoPosOperatoria`, `precoTopDupla`). Se ficar vazio, aparece "Consulte".
+Cada massagem do catálogo tem o seu preço (`precoEnergetica`, `precoTopRelax`, `precoTopRedux`, `precoMioTop`, `precoPosOperatoria`, `precoTopDupla`). Se ficar vazio, aparece "Consulte".
 
 Campo vazio (`""`) some do site sozinho. Por isso, enquanto não houver endereço, o site mostra "Medianeira-PR · hora marcada", e a duração não aparece.
 
