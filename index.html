@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luciana Dal Pozzo · Massoterapia em Medianeira-PR</title>
+<meta name="claude:search" content="Site em estilo cardápio virtual de uma massoterapeuta: serviços com preço, pacotes com presente surpresa, vale-presente e formulário que monta a mensagem de agendamento no WhatsApp. Visual claro em branco, verde-claro e azul-claro, com fotos e tipografia serifada.">
+<meta name="description" content="Massagem terapêutica, relaxante e drenagem linfática em Medianeira-PR, com hora marcada. Veja o cardápio de serviços e agende pelo WhatsApp.">
+<meta name="theme-color" content="#f6fbfa">
+<meta property="og:title" content="Luciana Dal Pozzo · Massoterapia">
+<meta property="og:description" content="Seu corpo pede uma pausa. Veja os serviços e agende pelo WhatsApp.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/is-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Símbolo de lótus (mesmo do cartão e do folder) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe9d3"/><stop offset="1" stop-color="#b9dcf3"/></linearGradient>
+  <linearGradient id="pg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f5ec"/><stop offset="1" stop-color="#a9e2c3"/></linearGradient>
+  <linearGradient id="pg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2f1fb"/><stop offset="1" stop-color="#a9d6f2"/></linearGradient>
+  <symbol id="lotus" viewBox="0 0 100 70">
+    <g stroke="#16313f" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M50 52 C36 47 21 43 6 45 C16 55 33 57 50 52Z" fill="url(#pg3)"/>
+      <path d="M50 52 C64 47 79 43 94 45 C84 55 67 57 50 52Z" fill="url(#pg3)"/>
+      <path d="M50 52 C43 37 33 27 20 22 C20 37 31 49 50 52Z" fill="url(#pg2)"/>
+      <path d="M50 52 C57 37 67 27 80 22 C80 37 69 49 50 52Z" fill="url(#pg2)"/>
+      <path d="M50 6 C61 21 61 40 50 52 C39 40 39 21 50 6Z" fill="url(#pg)"/>
+    </g>
+    <g stroke="#7cb7d9" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M18 61 C26 59 32 63 40 61 S54 59 60 61 S74 63 82 61"/><path d="M32 67 C38 65.5 44 68.5 50 67 S62 65.5 68 67"/></g>
+  </symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.93 9.93 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.07.89.9-2.99-.2-.31a8.2 8.2 0 1 1 6.84 3.73zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.77 4.77 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.47-.29z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="11.5" rx="1.5"/><path d="M2.5 9h19M12 9v11.5M12 9C10 5 6.5 4.5 6.5 7S10 9 12 9zm0 0c2-4 5.5-4.5 5.5-2S14 9 12 9z"/></g></symbol>
+</defs></svg>
+
+<a class="skip" href="#cardapio">Pular para o cardápio</a>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a href="#inicio" class="brand" aria-label="Luciana Dal Pozzo, início">
+      <svg class="brand__lotus" aria-hidden="true"><use href="#lotus"/></svg>
+      <span class="brand__name">Luciana Dal Pozzo<small>Massoterapia</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#presentes">Pacotes</a>
+      <a href="#primeira">Primeira vez</a>
+      <a href="#vale">Vale-presente</a>
+    </nav>
+    <a class="btn btn--sm" data-wa="Olá, Luciana! Vim pelo site e quero agendar uma sessão." href="#agendar">
+      <span>Agendar</span><span class="btn__ar"><svg><use href="#i-arrow"/></svg></span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__mesh" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <span class="water water--hero" aria-hidden="true">respira</span>
+
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="kicker reveal">Massoterapia<i></i>Medianeira-PR</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Seu corpo</span></span>
+        <span class="line"><span>pede uma</span></span>
+        <span class="line"><span><em class="hl">pausa</em></span></span>
+      </h1>
+      <p class="hero__lead reveal">Massagem para aliviar dor, tensão e estresse. Atendimento individual, com hora marcada, num espaço tranquilo.</p>
+      <div class="hero__cta reveal">
+        <a class="btn" href="#cardapio"><span>Ver o cardápio</span><span class="btn__ar"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="link-wa" data-wa="Olá, Luciana! Vim pelo site e quero agendar uma sessão." href="#agendar"><svg><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+      </div>
+      <ul class="hero__facts reveal">
+        <li><b data-cfg="precoSessao">R$ 200</b><span>por sessão</span></li>
+        <li data-cfg-wrap="duracao"><b data-cfg="duracao"></b><span>de sessão</span></li>
+        <li><b>1:1</b><span>só você e eu</span></li>
+      </ul>
+    </div>
+
+    <figure class="hero__media">
+      <div class="arch" data-parallax="0.06">
+        <img src="img/hero.jpg" alt="Mãos da massoterapeuta aliviando a tensão nos ombros de uma paciente" width="928" height="1152" fetchpriority="high">
+      </div>
+      <span class="tag tag--a" style="--d:.9s">Pescoço</span>
+      <span class="tag tag--b" style="--d:1.05s">Ombros</span>
+      <span class="tag tag--c" style="--d:1.2s">Lombar</span>
+      <figcaption class="hero__badge">
+        <svg aria-hidden="true"><use href="#i-gift"/></svg>
+        <span><b>1ª sessão</b> com presente surpresa</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__track">
+    <span>Massoterapia em Medianeira</span><span>Agende pelo WhatsApp</span><span>Terapêutica</span><span>Relaxante</span><span>Drenagem linfática</span><span>Hora marcada</span>
+    <span>Massoterapia em Medianeira</span><span>Agende pelo WhatsApp</span><span>Terapêutica</span><span>Relaxante</span><span>Drenagem linfática</span><span>Hora marcada</span>
+  </div></div>
+</section>
+
+<!-- ============ É PRA VOCÊ ============ -->
+<section class="sec sec--pra" aria-labelledby="t-pra">
+  <div class="wrap pra">
+    <div class="pra__head">
+      <span class="chip reveal">É pra você?</span>
+      <h2 id="t-pra" class="h2 reveal">A massagem é <em class="hl">pra você</em> se…</h2>
+    </div>
+    <ul class="pra__list">
+      <li class="reveal"><span class="ck"><svg><use href="#i-check"/></svg></span>Termina o dia com as costas e os ombros travados</li>
+      <li class="reveal"><span class="ck"><svg><use href="#i-check"/></svg></span>Passa horas em pé, sentado ou na linha de produção</li>
+      <li class="reveal"><span class="ck"><svg><use href="#i-check"/></svg></span>Sente o pescoço duro e a cabeça pesada</li>
+      <li class="reveal"><span class="ck"><svg><use href="#i-check"/></svg></span>Anda estressado, cansado e dormindo mal</li>
+      <li class="reveal"><span class="ck"><svg><use href="#i-check"/></svg></span>Fica com as pernas pesadas e inchadas</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CARDÁPIO ============ -->
+<section class="sec sec--menu" id="cardapio" aria-labelledby="t-menu">
+  <span class="water water--menu" aria-hidden="true">cuidado</span>
+  <div class="wrap">
+    <div class="menu__head">
+      <div>
+        <p class="kicker reveal">Cardápio de serviços<i></i>01</p>
+        <h2 id="t-menu" class="h2 reveal">Massagem não é <em class="hl">tudo igual</em></h2>
+      </div>
+      <p class="menu__intro reveal">Escolha pelo que você está sentindo. Toque em <b>Quero esta</b> e a mensagem para agendar já vai pronta no WhatsApp.</p>
+    </div>
+
+    <div class="filters reveal" role="group" aria-label="Filtrar pelo que você sente">
+      <button class="filter is-on" data-f="all" aria-pressed="true">Todas</button>
+      <button class="filter" data-f="dor" aria-pressed="false">Dor e tensão</button>
+      <button class="filter" data-f="estresse" aria-pressed="false">Estresse e cansaço</button>
+      <button class="filter" data-f="inchaco" aria-pressed="false">Inchaço</button>
+    </div>
+
+    <div class="menu">
+      <article class="item reveal" data-tags="dor" data-name="Massagem terapêutica">
+        <div class="item__img"><img src="img/terapeutica.jpg" alt="Massagem terapêutica nos ombros e no pescoço" width="928" height="1152" loading="lazy"></div>
+        <div class="item__body">
+          <span class="item__n">01</span>
+          <div class="item__row"><h3>Terapêutica</h3><span class="dots" aria-hidden="true"></span><span class="price" data-cfg="precoSessao">R$ 200</span></div>
+          <p>Para dor e tensão nas costas, ombros e pescoço. Foco nos pontos que travam.</p>
+          <div class="meta">
+            <span class="press" aria-label="Pressão firme"><i class="on"></i><i class="on"></i><i class="on"></i><em>Pressão firme</em></span>
+            <span class="meta__dur" data-cfg-wrap="duracao"><svg><use href="#i-clock"/></svg><span data-cfg="duracao"></span></span>
+          </div>
+          <button class="want" data-want="Massagem terapêutica">Quero esta <svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+
+      <article class="item reveal" data-tags="estresse" data-name="Massagem relaxante">
+        <div class="item__img"><img src="img/relaxante.jpg" alt="Massagem relaxante com movimentos lentos" width="928" height="1152" loading="lazy"></div>
+        <div class="item__body">
+          <span class="item__n">02</span>
+          <div class="item__row"><h3>Relaxante</h3><span class="dots" aria-hidden="true"></span><span class="price" data-cfg="precoSessao">R$ 200</span></div>
+          <p>Para estresse, ansiedade e cansaço. Movimentos lentos para o corpo desligar.</p>
+          <div class="meta">
+            <span class="press" aria-label="Pressão leve a média"><i class="on"></i><i class="on"></i><i></i><em>Leve a média</em></span>
+            <span class="meta__dur" data-cfg-wrap="duracao"><svg><use href="#i-clock"/></svg><span data-cfg="duracao"></span></span>
+          </div>
+          <button class="want" data-want="Massagem relaxante">Quero esta <svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+
+      <article class="item reveal" data-tags="inchaco" data-name="Drenagem linfática">
+        <div class="item__img"><img src="img/drenagem.jpg" alt="Drenagem linfática nas pernas" width="928" height="1152" loading="lazy"></div>
+        <div class="item__body">
+          <span class="item__n">03</span>
+          <div class="item__row"><h3>Drenagem linfática</h3><span class="dots" aria-hidden="true"></span><span class="price" data-cfg="precoSessao">R$ 200</span></div>
+          <p>Para a sensação de inchaço e pernas pesadas. Movimentos suaves e ritmados.</p>
+          <div class="meta">
+            <span class="press" aria-label="Pressão suave"><i class="on"></i><i></i><i></i><em>Suave</em></span>
+            <span class="meta__dur" data-cfg-wrap="duracao"><svg><use href="#i-clock"/></svg><span data-cfg="duracao"></span></span>
+          </div>
+          <button class="want" data-want="Drenagem linfática">Quero esta <svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+
+      <article class="item item--ask reveal" data-tags="dor estresse inchaco" data-name="Não sei qual">
+        <div class="item__body">
+          <span class="q" aria-hidden="true">?</span>
+          <h3>Não sabe qual escolher?</h3>
+          <p>Na primeira sessão a gente conversa e eu indico a melhor para você. Me conta o que você sente.</p>
+          <button class="want want--dark" data-want="Não sei qual">Me ajuda a escolher <svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PACOTES / PRESENTES ============ -->
+<section class="sec sec--gifts" id="presentes" aria-labelledby="t-gifts">
+  <div class="wrap">
+    <div class="gifts__head">
+      <p class="kicker reveal">Sessões e pacotes<i></i>02</p>
+      <h2 id="t-gifts" class="h2 reveal">Toda sessão começa com um <em class="hl">presente</em></h2>
+      <p class="lead reveal">A primeira sessão já vem com um mimo surpresa. Nos pacotes, o presente fica maior. O que tem dentro? Só abrindo.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan reveal" data-plan="1ª sessão">
+        <header><span class="plan__k">Avulsa</span><h3>1ª sessão</h3></header>
+        <p class="plan__price"><span data-cfg="precoSessao">R$ 200</span></p>
+        <div class="gift gift--s" aria-hidden="true"><span></span></div>
+        <p class="plan__gift"><svg><use href="#i-gift"/></svg>Ganha um mimo surpresa</p>
+        <button class="plan__btn" data-plan-btn="1ª sessão">Agendar a primeira</button>
+      </article>
+
+      <article class="plan plan--hi reveal" data-plan="Pacote de 5 sessões">
+        <span class="plan__ribbon">Mais escolhido</span>
+        <header><span class="plan__k">Pacote</span><h3>5 sessões</h3></header>
+        <p class="plan__price"><span data-cfg="precoPacote5" data-empty="Valor pelo WhatsApp"></span></p>
+        <div class="gift gift--m" aria-hidden="true"><span></span></div>
+        <p class="plan__gift"><svg><use href="#i-gift"/></svg>Ganha um presente surpresa maior</p>
+        <button class="plan__btn" data-plan-btn="Pacote de 5 sessões">Quero o de 5</button>
+      </article>
+
+      <article class="plan reveal" data-plan="Pacote de 10 sessões">
+        <header><span class="plan__k">Pacote</span><h3>10 sessões</h3></header>
+        <p class="plan__price"><span data-cfg="precoPacote10" data-empty="Valor pelo WhatsApp"></span></p>
+        <div class="gift gift--l" aria-hidden="true"><span></span></div>
+        <p class="plan__gift"><svg><use href="#i-gift"/></svg>Ganha o presente surpresa mais especial</p>
+        <button class="plan__btn" data-plan-btn="Pacote de 10 sessões">Quero o de 10</button>
+      </article>
+    </div>
+
+    <figure class="gifts__photo reveal">
+      <img src="img/presente.jpg" alt="Caixinha de presente com fita verde-clara" width="1376" height="768" loading="lazy">
+      <figcaption>O presente vai junto com o cuidado. Cada um é escolhido com carinho.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PRIMEIRA SESSÃO ============ -->
+<section class="sec sec--first" id="primeira" aria-labelledby="t-first">
+  <div class="wrap first">
+    <div class="first__media reveal">
+      <img src="img/ambiente.jpg" alt="Sala de atendimento clara e tranquila, com maca e toalhas" width="1264" height="848" loading="lazy" data-parallax="0.05">
+      <span class="water water--first" aria-hidden="true">calma</span>
+    </div>
+    <div class="first__copy">
+      <p class="kicker reveal">Primeira vez?<i></i>03</p>
+      <h2 id="t-first" class="h2 reveal">Como é a sua <em class="hl">primeira</em> sessão</h2>
+      <ol class="steps">
+        <li class="reveal"><span class="big">01</span><div><b>A gente conversa</b><span>Onde dói, há quanto tempo e como é a sua rotina.</span></div></li>
+        <li class="reveal"><span class="big">02</span><div><b>Técnica escolhida para você</b><span>Terapêutica, relaxante ou drenagem, conforme o que você precisa.</span></div></li>
+        <li class="reveal"><span class="big">03</span><div><b>Ambiente reservado, sem pressa</b><span>Uma sessão sem correria<span data-cfg-wrap="duracao">, de <span data-cfg="duracao"></span></span>, num espaço tranquilo.</span></div></li>
+        <li class="reveal"><span class="big">04</span><div><b>Dicas para o dia a dia</b><span>No fim, te passo cuidados para manter o resultado e quando é bom voltar.</span></div></li>
+      </ol>
+      <div class="alert reveal" role="note">
+        <span class="alert__ex" aria-hidden="true">!</span>
+        <p><b>Dor forte ou formigamento?</b> Dor que desce pela perna, formigamento ou dor depois de uma queda: procure um médico primeiro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALE-PRESENTE ============ -->
+<section class="sec sec--vale" id="vale" aria-labelledby="t-vale">
+  <div class="wrap vale reveal">
+    <div class="vale__card" aria-hidden="true">
+      <div class="vale__top"><svg><use href="#lotus"/></svg><span>Luciana Dal Pozzo · Massoterapia</span></div>
+      <p class="vale__t">Vale-<em>massagem</em></p>
+      <p class="vale__s">1 sessão de massoterapia</p>
+      <div class="vale__to"><span>Para</span><b class="typing" data-names="Mãe|Pai|Sogra|Amiga|Você">Mãe</b></div>
+    </div>
+    <div class="vale__copy">
+      <p class="kicker">Vale-presente<i></i>04</p>
+      <h2 id="t-vale" class="h2">Presente que <em class="hl">alivia</em></h2>
+      <p class="lead">Dê uma sessão de massagem para quem você gosta. Você escolhe a pessoa, eu preparo o vale com o nome dela.</p>
+      <a class="btn" data-wa="Olá, Luciana! Quero dar um vale-massagem de presente." href="#agendar"><span>Pedir um vale-presente</span><span class="btn__ar"><svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AGENDAR ============ -->
+<section class="sec sec--book" id="agendar" aria-labelledby="t-book">
+  <div class="hero__mesh hero__mesh--book" aria-hidden="true"></div>
+  <div class="wrap book">
+    <div class="book__copy">
+      <p class="kicker reveal">Agendar<i></i>05</p>
+      <h2 id="t-book" class="h2 reveal">Vamos <em class="hl">cuidar</em> de você?</h2>
+      <p class="lead reveal">Preencha em 20 segundos. A mensagem abre pronta no WhatsApp e eu te respondo com os horários livres.</p>
+      <ul class="contacts reveal">
+        <li><svg><use href="#i-wa"/></svg><div><small>WhatsApp</small><a data-wa="Olá, Luciana! Vim pelo site." href="#agendar" data-cfg="whatsappTexto">(45) 99997-5069</a></div></li>
+        <li><svg><use href="#i-ig"/></svg><div><small>Instagram</small><a data-ig href="https://instagram.com/ludalpozzo_massoterapia" target="_blank" rel="noopener">@<span data-cfg="instagram">ludalpozzo_massoterapia</span></a></div></li>
+        <li><svg><use href="#i-pin"/></svg><div><small>Endereço</small><span data-addr>Medianeira-PR · hora marcada</span></div></li>
+        <li data-cfg-wrap="horario"><svg><use href="#i-clock"/></svg><div><small>Horário</small><span data-cfg="horario"></span></div></li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="form" novalidate>
+      <fieldset>
+        <legend>Qual massagem?</legend>
+        <div class="seg" id="f-serv">
+          <label><input type="radio" name="serv" value="Massagem terapêutica" checked><span>Terapêutica</span></label>
+          <label><input type="radio" name="serv" value="Massagem relaxante"><span>Relaxante</span></label>
+          <label><input type="radio" name="serv" value="Drenagem linfática"><span>Drenagem</span></label>
+          <label><input type="radio" name="serv" value="Não sei qual"><span>Não sei</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Sessão ou pacote</legend>
+        <div class="seg" id="f-plan">
+          <label><input type="radio" name="plan" value="1ª sessão" checked><span>Avulsa</span></label>
+          <label><input type="radio" name="plan" value="Pacote de 5 sessões"><span>5 sessões</span></label>
+          <label><input type="radio" name="plan" value="Pacote de 10 sessões"><span>10 sessões</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Melhor período</legend>
+        <div class="seg">
+          <label><input type="radio" name="per" value="manhã" checked><span>Manhã</span></label>
+          <label><input type="radio" name="per" value="tarde"><span>Tarde</span></label>
+          <label><input type="radio" name="per" value="noite"><span>Noite</span></label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" type="text" autocomplete="given-name" placeholder="Como posso te chamar?" maxlength="60" required>
+        <p class="err" id="e-nome" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-obs">Onde dói ou o que sente <span class="opt">(opcional)</span></label>
+        <textarea id="f-obs" name="obs" rows="2" maxlength="300" placeholder="Ex.: ombro direito travado há uma semana"></textarea>
+      </div>
+      <div class="preview" aria-live="polite"><small>Sua mensagem</small><p id="preview"></p></div>
+      <button class="btn btn--wa" type="submit"><svg><use href="#i-wa"/></svg><span>Enviar no WhatsApp</span></button>
+      <p class="form__note">Nada fica salvo aqui: a mensagem vai direto para o WhatsApp da Luciana.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec sec--faq" aria-labelledby="t-faq">
+  <div class="wrap faq">
+    <div>
+      <p class="kicker reveal">Dúvidas<i></i>06</p>
+      <h2 id="t-faq" class="h2 reveal">Antes de <em class="hl">marcar</em></h2>
+    </div>
+    <div class="faq__list">
+      <details class="reveal"><summary>Quanto custa uma sessão?<span class="pm" aria-hidden="true"></span></summary><p>A sessão avulsa custa <b data-cfg="precoSessao">R$ 200</b>. Nos pacotes de 5 e de 10 sessões você ganha um presente surpresa. Os valores dos pacotes eu passo pelo WhatsApp.</p></details>
+      <details class="reveal" data-cfg-wrap="duracao"><summary>Quanto tempo dura?<span class="pm" aria-hidden="true"></span></summary><p>A sessão dura <b data-cfg="duracao"></b>, sem correria.</p></details>
+      <details class="reveal"><summary>Onde é o atendimento?<span class="pm" aria-hidden="true"></span></summary><p data-addr-long>Em Medianeira-PR, com hora marcada. Te passo o endereço certinho quando a gente agendar.</p></details>
+      <details class="reveal"><summary>Preciso levar alguma coisa?<span class="pm" aria-hidden="true"></span></summary><p>Não. Venha com roupa confortável. Toalhas e tudo o que for preciso ficam por minha conta.</p></details>
+      <details class="reveal"><summary>Qual massagem é melhor para mim?<span class="pm" aria-hidden="true"></span></summary><p>Depende do que você sente. Dor e tensão: terapêutica. Estresse e cansaço: relaxante. Inchaço e pernas pesadas: drenagem. Na dúvida, a gente conversa no começo da sessão e eu indico.</p></details>
+      <details class="reveal"><summary>Posso dar uma sessão de presente?<span class="pm" aria-hidden="true"></span></summary><p>Pode! Me chama no WhatsApp que eu preparo o vale-massagem com o nome da pessoa.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <svg aria-hidden="true"><use href="#lotus"/></svg>
+      <p class="foot__name">Luciana<br>Dal Pozzo</p>
+      <p class="foot__sub">Massoterapia · <span data-addr-short>Medianeira-PR</span></p>
+    </div>
+    <div class="foot__cta">
+      <p class="foot__big">Seu corpo pede uma <em>pausa.</em></p>
+      <a class="btn btn--light" data-wa="Olá, Luciana! Vim pelo site e quero agendar uma sessão." href="#agendar"><span>Agendar agora</span><span class="btn__ar"><svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+  <div class="wrap foot__bar">
+    <span>© <span id="ano">2026</span> Luciana Dal Pozzo</span>
+    <a data-ig href="https://instagram.com/ludalpozzo_massoterapia" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<!-- Barra fixa no celular -->
+<div class="dock" id="dock">
+  <a class="dock__wa" data-wa="Olá, Luciana! Vim pelo site e quero agendar uma sessão." href="#agendar"><svg><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
