@@ -22,7 +22,10 @@ Abra `js/config.js` (dá para editar direto no site do GitHub, no ícone de láp
 endereco: "Rua Exemplo, 123 · Centro · Medianeira-PR",
 duracao: "50 min",
 precoPacote5: "R$ 900",
+precoTopDupla: "R$ 350",
 ```
+
+Cada massagem do cardápio tem o seu preço (`precoEnergetica`, `precoTopRelax`, `precoTopRedux`, `precoMioTop`, `precoPosOperatoria`, `precoTopDupla`). Se ficar vazio, aparece "Consulte".
 
 Campo vazio (`""`) some do site sozinho. Por isso, enquanto não houver endereço, o site mostra "Medianeira-PR · hora marcada", e a duração não aparece.
 
@@ -49,6 +52,10 @@ Pronto. Esse link vai na bio do Instagram, no status do WhatsApp e pode virar QR
 ## Domínio próprio (opcional)
 
 Se um dia quiser `ludalpozzo.com.br`: registre no registro.br (cerca de R$ 40 por ano), depois em **Settings → Pages → Custom domain** coloque o domínio e siga as instruções de DNS que o GitHub mostra.
+
+## No ar
+
+O site está publicado em https://nataliadalpozzo.github.io/ludalpozzo_massoterapia/ (repositório `ludalpozzo_massoterapia`). Toda mudança enviada para a branch `main` vai para o ar em cerca de 1 minuto.
 
 ## Fotos
 

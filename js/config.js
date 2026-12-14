@@ -21,6 +21,13 @@ window.SITE = {
 
   // Preços
   precoSessao: "R$ 200",
+  // Preço de cada massagem do cardápio. Vazio = aparece "Consulte".
+  precoEnergetica: "R$ 200",
+  precoTopRelax: "R$ 200",
+  precoTopRedux: "R$ 200",
+  precoMioTop: "R$ 200",
+  precoPosOperatoria: "R$ 200",
+  precoTopDupla: "",
   // Valor dos pacotes. Vazio = aparece "Valor pelo WhatsApp".
   precoPacote5: "",
   precoPacote10: "",
